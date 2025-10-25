@@ -14,7 +14,8 @@ const LineItem = ({ list, handleCheck, handleDelete }) => {
         type="button"
         onClick={() => handleDelete(list.id)}
         tabIndex="0"
-        aria-label={`Delete ${list.list}`}
+        aria-label={`Delete ${list.list}`
+      }
       />
     </li>
   );

@@ -39,7 +39,7 @@ main {
   display: flex;
   flex-direction: column;
   flex-grow: 1;
-  
+
 }
 
 footer {
@@ -57,11 +57,11 @@ ul {
 }
 
 .item {
-  background-color: rgb(114, 171, 221);
+  background-color: rgb(187, 203, 216);
   display: flex;
   justify-content: flex-start;
   align-items: center;
-margin-bottom: 5px;
+  margin-bottom: 5px;
   padding: 0.5rem 0 0.5rem 0.5rem;
 
 
@@ -86,10 +86,68 @@ margin-bottom: 5px;
   min-width: 48px;
   height: 36px;
   font-size: 1rem;
-  color: steelblue;
+  color: rgb(0, 6, 10);
   cursor: pointer;
 }
 
 .item svg:hover {
   color: red;
+}
+
+.addForm {
+  width: 100%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding: 0 0.5rem 0.25rem;
+  margin: 0.5rem 0 0;
+  border-bottom: 1px solid rgb(1, 8, 36);
+}
+
+.addFrom label {
+  position: absolute;
+
+}
+
+.addForm input[type='text'] {
+  flex-grow: 1;
+  max-width: calc(100%- 50px);
+  min-height: 48px;
+  font-size: 1rem;
+  padding: 0.25rem;
+  outline: none;
+}
+
+button {
+  height: 48px;
+  min-width: 48px;
+  border-radius: 0.25rem;
+  padding: 0.5rem;
+  background-color: #c2b2b2;
+  cursor: pointer;
+}
+
+.searchForm {
+  width: 100%;
+  display: flex;
+  align-content: flex-start;
+  padding: 0.25rem;
+
+}
+
+.searchForm input[type='text'] {
+  flex-grow: 1;
+  padding: 0.20rem;
+  height: 48px;
+  font-size: 0.75rem;
+  border-radius: 5px;
+  outline: none;
+}
+
+.container {
+  width: 100px;
+  height: 100px;
+  border: 2px solid red;
+  display: flex;
+  
 }
