@@ -2,12 +2,12 @@ import "./index.css";
 import  ItemList  from './ItemList'
 
 
-const Content = ({ lists, handleCheck, handleDelete }) => {
+const Content = ({ items, handleCheck, handleDelete }) => {
   return (
     <main>
-      {lists.length ? (
+      {items.length ? (
          < ItemList  
-         lists={lists}
+         items={items}
          handleCheck={handleCheck}
          handleDelete={handleDelete}
          />

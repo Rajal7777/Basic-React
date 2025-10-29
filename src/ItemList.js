@@ -1,21 +1,19 @@
 import React from "react";
 import LineItem from "./LineItem";
 
-const ItemList = ({ lists, handleCheck, handleDelete }) => {
+const Itemitem = ({ items, handleCheck, handleDelete }) => {
   return (
-    <div>
-      <ul>
-        {lists.map((list) => (
-          <LineItem
-            key={list.id}
-            list={list}
-            handleCheck={handleCheck}
-            handleDelete={handleDelete}
-          />
-        ))}
-      </ul>
-    </div>
+    <ul>
+      {items.map((item) => (
+        <LineItem
+          key={item.id}
+          item={item}
+          handleCheck={handleCheck}
+          handleDelete={handleDelete}
+        />
+      ))}
+    </ul>
   );
 };
 
-export default ItemList;
+export default Itemitem;

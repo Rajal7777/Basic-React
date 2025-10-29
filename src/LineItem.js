@@ -1,20 +1,20 @@
 import React from "react";
 import { FaTrashAlt } from "react-icons/fa";
 
-const LineItem = ({ list, handleCheck, handleDelete }) => {
+const LineItem = ({ item, handleCheck, handleDelete }) => {
   return (
     <li className="item">
       <input
         type="checkbox"
-        onChange={() => handleCheck(list.id)}
-        checked={list.checked}
+        onChange={() => handleCheck(item.id)}
+        checked={item.checked}
       />
-      <label>{list.item}</label>
+      <label>{item.item}</label>
       <FaTrashAlt
         type="button"
-        onClick={() => handleDelete(list.id)}
+        onClick={() => handleDelete(item.id)}
         tabIndex="0"
-        aria-label={`Delete ${list.list}`
+        aria-label={`Delete ${item.item}`
       }
       />
     </li>
